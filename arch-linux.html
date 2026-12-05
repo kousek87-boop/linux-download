@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arch Linux | NEXUS DOWNLOADS</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1220;
+    color: white;
+    line-height: 1.6;
+}
+
+header {
+    padding: 20px 8%;
+    background: #111c30;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.arch-logo {
+    font-size: 100px;
+    font-weight: bold;
+    color: #1793d1;
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 48px;
+    color: #60a5fa;
+}
+
+.hero p {
+    color: #b8c5d6;
+    margin: 15px 0 25px;
+}
+
+.button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #1793d1;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 7px;
+}
+
+.button:hover {
+    background: #0876ad;
+}
+
+.secondary {
+    background: #26364d;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+}
+
+.card {
+    background: #142238;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+    border: 1px solid #26364d;
+}
+
+h2 {
+    color: #60a5fa;
+    margin-bottom: 15px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+.checksum {
+    background: #09101c;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+    color: #65d6ff;
+    font-size: 13px;
+    margin: 12px 0;
+}
+
+footer {
+    background: #111c30;
+    text-align: center;
+    padding: 25px;
+    color: #9caec4;
+    margin-top: 30px;
+}
+
+@media(max-width:600px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEXUS DOWNLOADS</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#installation">Guide</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="arch-logo">A</div>
+    <h1>Arch Linux</h1>
+    <p>A lightweight and flexible Linux distribution.</p>
+
+    <a class="button"
+       href="https://archlinux.org/download/"
+       target="_blank" rel="noopener">
+       ⬇ Download Latest ISO
+    </a>
+
+    <a class="button secondary"
+       href="https://wiki.archlinux.org/title/Installation_guide"
+       target="_blank" rel="noopener">
+       Installation Guide
+    </a>
+</section>
+
+<div class="container">
+
+    <section class="card">
+        <h2>🐧 About Arch Linux</h2>
+        <p>
+        Arch Linux is an independent, lightweight and flexible
+        Linux distribution. It gives users control over their
+        operating system and allows extensive customization.
+        </p>
+    </section>
+
+    <section class="card" id="requirements">
+        <h2>💻 System Requirements</h2>
+        <ul>
+            <li>Architecture: x86_64 compatible CPU</li>
+            <li>RAM: 512 MB minimum stated by ArchWiki;
+                more is needed for the live installer.</li>
+            <li>Disk: Basic installation can require less than 2 GB;
+                additional space is recommended.</li>
+            <li>Internet connection: Recommended for installation.</li>
+            <li>USB drive: Recommended for installation media.</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>🔐 SHA256 Checksum</h2>
+        <p>
+        Verify the downloaded ISO before installing it.
+        This checksum is for the 2026.11.01 release.
+        Always check the official page for the current release.
+        </p>
+
+        <div class="checksum">
+        01bcdcf01af2f7d58f2794899c834770d25c9bfc945bd092b32bb66672a4a216
+        </div>
+
+        <a class="button secondary"
+           href="https://archlinux.org/download/#checksums"
+           target="_blank" rel="noopener">
+           View Official Checksums
+        </a>
+    </section>
+
+    <section class="card">
+        <h2>⚙ UEFI and BIOS Support</h2>
+        <ul>
+            <li>UEFI boot support: Yes</li>
+            <li>Legacy BIOS boot support: Yes</li>
+            <li>UEFI bootloader on the ISO: systemd-boot</li>
+            <li>BIOS bootloader on the ISO: Syslinux</li>
+            <li>Secure Boot: Not supported by the standard
+                installation image by default.</li>
+        </ul>
+    </section>
+
+    <section class="card" id="installation">
+        <h2>📖 Installation Guide</h2>
+        <p>
+        Follow the official step-by-step Arch Linux
+        installation instructions.
+        </p>
+
+        <a class="button"
+           href="https://wiki.archlinux.org/title/Installation_guide"
+           target="_blank" rel="noopener">
+           Open Installation Guide
+        </a>
+    </section>
+
+    <section class="card">
+        <h2>🌐 Official Arch Linux Website</h2>
+        <p>Visit the official Arch Linux website for updates,
+        documentation and community support.</p>
+
+        <a class="button"
+           href="https://archlinux.org/"
+           target="_blank" rel="noopener">
+           Visit Arch Linux
+        </a>
+    </section>
+
+</div>
+
+<footer>
+    <p>© 2026 NEXUS DOWNLOADS</p>
+    <p>Arch Linux is a trademark of its respective owner.</p>
+</footer>
+
+</body>
+</html>
