@@ -1,0 +1,276 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #090d18;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #111827;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #29334a;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #55d6e8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #55d6e8;
+}
+
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #171d3c, #101b2e, #090d18);
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #8b7cff;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #b6c1d5;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #7968ff;
+    padding: 14px 25px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-btn:hover {
+    background: #5544df;
+}
+
+.catalog {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.catalog h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.catalog > p {
+    color: #a9b5c9;
+    margin-bottom: 25px;
+}
+
+#search {
+    width: 100%;
+    max-width: 450px;
+    padding: 14px;
+    background: #151f31;
+    border: 1px solid #35415a;
+    border-radius: 8px;
+    color: white;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+#search:focus {
+    border-color: #8b7cff;
+}
+
+.filters {
+    margin-bottom: 30px;
+}
+
+.filters button {
+    padding: 10px 16px;
+    margin: 5px;
+    border: 1px solid #3c4964;
+    background: #151f31;
+    color: white;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.filters button:hover,
+.filters button.active {
+    background: #7968ff;
+}
+
+.linux-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.linux-card {
+    background: #151f31;
+    border: 1px solid #303c53;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.linux-card:hover {
+    transform: translateY(-5px);
+    border-color: #8b7cff;
+}
+
+.linux-card h3 {
+    font-size: 21px;
+    color: #55d6e8;
+    margin-bottom: 12px;
+}
+
+.linux-card p {
+    color: #aab7cb;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 65px;
+}
+
+.level {
+    display: inline-block;
+    background: #27344b;
+    color: #d1d9eb;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    margin: 15px 0;
+}
+
+.download-btn,
+.guide-btn {
+    display: inline-block;
+    padding: 11px 12px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 5px 3px 0 0;
+}
+
+.download-btn {
+    background: #167a57;
+    color: white;
+}
+
+.download-btn:hover {
+    background: #20a575;
+}
+
+.guide-btn {
+    border: 1px solid #56627b;
+    color: white;
+}
+
+.guide-btn:hover {
+    background: #34415b;
+}
+
+.empty {
+    color: #aab7cb;
+    padding: 30px;
+}
+
+.about {
+    background: #111827;
+    padding: 65px 10%;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.about h2 {
+    color: #55d6e8;
+    margin-bottom: 20px;
+}
+
+.about p {
+    color: #aab7cb;
+    max-width: 750px;
+    margin: 12px auto;
+}
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #070b13;
+    color: #aab7cb;
+    line-height: 2;
+}
+
+footer h3 {
+    color: #55d6e8;
+}
+
+@media (max-width: 800px) {
+    .linux-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 550px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .linux-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding: 75px 15px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .filters button {
+        margin: 3px;
+    }
+}
