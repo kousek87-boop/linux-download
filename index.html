@@ -1,2 +1,64 @@
-<a href="arch-linux.html">Arch Linux Downloads</a>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS DOWNLOADS | Linux Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">NEXUS <span>DOWNLOADS</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#linux">Linux</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>WELCOME TO NEXUS DOWNLOADS</h1>
+    <h2>Your Linux Download Center</h2>
+    <p>Discover and download popular Linux distributions from their official websites.</p>
+    <a href="#linux" class="main-btn">Explore Linux ↓</a>
+</section>
+
+<section class="catalog" id="linux">
+    <h2>Linux Distributions</h2>
+    <p>Find your favourite Linux operating system.</p>
+
+    <input type="text" id="search" placeholder="Search Linux...">
+
+    <div class="filters">
+        <button onclick="filterLinux('all')">All</button>
+        <button onclick="filterLinux('beginner')">Beginner</button>
+        <button onclick="filterLinux('intermediate')">Intermediate</button>
+        <button onclick="filterLinux('advanced')">Advanced</button>
+    </div>
+
+    <div id="linux-list" class="linux-grid"></div>
+</section>
+
+<section class="about" id="about">
+    <h2>About NEXUS DOWNLOADS</h2>
+    <p>
+        NEXUS DOWNLOADS is a Linux distribution directory.
+        Explore different operating systems and find official
+        download pages and installation guides.
+    </p>
+    <p>Always check system requirements and verify ISO files
+    using the official project's instructions.</p>
+</section>
+
+<footer>
+    <h3>NEXUS DOWNLOADS</h3>
+    <p>Explore Linux. Discover freedom.</p>
+    <p>© 2026 NEXUS DOWNLOADS</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
 
