@@ -1,7 +1,7 @@
 import os
 from flask import Flask, render_template
 
-app = Flask(__name__, template_folder=".")
+app = Flask(__name__, template_folder=".", static_folder=".", static_url_path="")
 
 @app.route("/")
 def home():
